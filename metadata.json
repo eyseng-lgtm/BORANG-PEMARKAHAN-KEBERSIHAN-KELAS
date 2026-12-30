@@ -1,0 +1,6 @@
+{
+  "name": "Borang Pemarkahan Pertandingan Kebersihan Kelas",
+  "description": "Aplikasi web responsif SJKC Chung Hua Bau untuk pemarkahan kebersihan kelas secara langsung, integrasi Google Sheet/Drive, dan penjanaan laporan PDF satu muka surat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
